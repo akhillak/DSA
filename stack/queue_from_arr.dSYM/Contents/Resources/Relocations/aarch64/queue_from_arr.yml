@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/akhil/codes/stack/queue_from_arr'
+relocations:     []
+...
